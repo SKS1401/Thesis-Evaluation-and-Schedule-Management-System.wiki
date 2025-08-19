@@ -35,3 +35,13 @@ A responsive web system for academic scheduling and project/thesis evaluation.
 - **Responsive Design:** Works smoothly on both desktop and mobile screens  
 
 ---
+## 5. Usage
+
+- **User Login:** Teachers → dashboards; Students → project workspace  
+- **Routine View:** Public (no login) access to batch weekly and daily schedules  
+- **Reschedule/Cancel:** Must be 24h in advance; system checks conflicts for teacher, batch, room; updates logs and notifies  
+- **Monitor Actions:** Generate schedules, mark classes as conducted/missed, view course stats  
+- **Project/Group Work:** Students join with a class code, form groups (2–4 members), upload one submission per task  
+- **Thesis Supervision:** Supervisor schedules meetings; evaluators join defenses; final marks = supervisor (50) + evaluator average (50); results published  
+
+---
