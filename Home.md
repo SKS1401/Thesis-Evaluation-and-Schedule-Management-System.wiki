@@ -45,3 +45,18 @@ A responsive web system for academic scheduling and project/thesis evaluation.
 - **Thesis Supervision:** Supervisor schedules meetings; evaluators join defenses; final marks = supervisor (50) + evaluator average (50); results published  
 
 ---
+
+
+## 6. Assets
+
+- **Images/Icons:**  
+  - Status badges (Online, Offline, Rescheduled)  
+  - Course, Teacher, Room, Slot management icons  
+  - Groups, Tasks, Announcements, Comments icons  
+  - Evaluation/Marks, Thesis/Defense icons  
+
+- **Diagrams:** Flow diagram (Mermaid + PNG), UI wireframes  
+
+- **Audio:** Simple notification sounds for submission success, reschedule confirmation, mark publication  
+
+---
