@@ -19,5 +19,4 @@ A responsive web system for academic scheduling and project/thesis evaluation.
 - **Target Platform:** Web application (desktop + mobile responsive)  
 - **Visual Style:** Clean dashboard UI, tables and cards with status badges (Online, Offline, Rescheduled)  
 - **Audio Style:** Minimal notification sounds on important actions (reschedule success, assignment submission, mark publication)   
-## 3. Project Flow Screens and Flow
-The main screens of the project and how users move between them:
+
